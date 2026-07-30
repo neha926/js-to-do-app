@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    box-sizing:border-box;
+    font-family: HELVETICASCHOOL;
+    padding: 0.6vw 1vw;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    font-size: 1.5vw;
+}
+@font-face {
+    font-family: HELVETICASCHOOL;
+    src: url(../../assets/fonts/HELVETICASCHOOL.TTF);
+}
+body{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#main_container{
+    padding: 2vw;
+    background-color: rgba(255, 255, 255, 0.214);
+    border: solid rgb(255, 255, 255) 3px;
+    color: white;
+    border-radius: 20px;
+    width: 32vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2vw;
+    
+}
+
+#input_val{
+    border: none;
+    outline: none;
+    width: 20vw;
+    background:linear-gradient(to bottom right, rgba(232, 156, 224, 0.822),rgba(232, 156, 224, 0.247));
+    
+}
+#input_val::placeholder{
+    color: black;
+    font-size: 1.5vw;
+}
+
+#list_item{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    list-style: none;
+    gap: 15px;
+    
+}
+
+.list_unity{
+    border: none;
+    outline: none;
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 20vw;
+    background:linear-gradient(to bottom right, rgba(232, 156, 224, 0.822),rgba(232, 156, 224, 0.247));
+    color: black;
+    gap: 10px;
+    
+}
+
+i{  position: absolute;
+    top: 1.5px;
+    right: 20px;
+    color: rgba(0, 0, 0, 0.744);
+    cursor: pointer;
+    
+}
+
+.info_button{
+    cursor: pointer;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    background:linear-gradient(to bottom right, rgba(232, 156, 224, 0.822),rgba(232, 156, 224, 0.247));
+
+}
+
+.info_button:active{
+    background-color:rgba(232, 156, 225, 0.674) ;
+    
+}
